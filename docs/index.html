@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ECO Legal Analytics Engine</title>
+  <style>
+    :root{font-family:system-ui,sans-serif;color:#14251e;background:#f4f7f5}body{max-width:900px;margin:4rem auto;padding:0 1.25rem}header,section{background:white;border:1px solid #dce7e0;border-radius:14px;padding:1.5rem;margin:1rem 0}h1{color:#176b4d}code{background:#edf3ef;padding:.2rem .4rem;border-radius:4px}.badge{color:#176b4d;font-weight:700}
+  </style>
+</head>
+<body>
+  <header><p class="badge">ECO-SYS · LEGAL OPERATIONS</p><h1>Legal Analytics Engine</h1><p>Measure active matter workload, deadline exposure, case cycle time, and service-level performance from validated operational records.</p></header>
+  <section><h2>Metrics</h2><ul><li>Open and completed matter counts.</li><li>Open overdue matters and deadlines within seven days.</li><li>High-risk work flagged by deadline proximity or complexity.</li><li>Mean completed-matter cycle time and on-time completion rate.</li><li>Open workload ranked by assignee.</li></ul></section>
+  <section><h2>Use</h2><p>Run <code>go run ./cmd/server</code> and send a dataset to <code>POST /api/v1/metrics</code>. The request schema, calculation rules, and validation are documented in the <a href="https://github.com/simoouahbiGHALINOA/eco-legal-analytics-engine">repository README</a>.</p><p><a href="architecture.md">Architecture notes</a> · <a href="https://github.com/simoouahbiGHALINOA/eco-legal-analytics-engine">Source on GitHub</a></p></section>
+  <section><h2>Important</h2><p>Metrics and risk flags describe workflow data; they are not legal advice. Use an authorization layer and protect sensitive client data when integrating this stateless analytics service.</p></section>
+</body>
+</html>
