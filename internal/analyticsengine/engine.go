@@ -9,6 +9,8 @@ import (
 	"sort"
 	"strings"
 	"time"
+
+	"github.com/simoouahbiGHALINOA/eco-legal-analytics-engine/internal/platform"
 )
 
 var ErrInvalidMatter = errors.New("matter requires unique id, assignee, status, valid dates, and complexity from 1 to 5")
@@ -143,7 +145,7 @@ func Handler() http.Handler {
 		}
 		writeJSON(w, http.StatusOK, metrics)
 	})
-	return mux
+	return platform.Wrap(mux, "eco-legal-analytics-engine")
 }
 
 func decodeJSON(w http.ResponseWriter, r *http.Request, destination any) error {

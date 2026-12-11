@@ -83,4 +83,23 @@ func TestHTTPMetricsEndpoints(t *testing.T) {
 	if recorder.Code != http.StatusOK {
 		t.Fatalf("GET health status = %d", recorder.Code)
 	}
+
+	t.Setenv("ECO_API_KEY", "test-service-key")
+	recorder = httptest.NewRecorder()
+	handler.ServeHTTP(recorder, httptest.NewRequest(http.MethodGet, "/api/v1/metrics", nil))
+	if recorder.Code != http.StatusUnauthorized {
+		t.Fatalf("unauthorized metrics status = %d", recorder.Code)
+	}
+	httpRequest := httptest.NewRequest(http.MethodGet, "/api/v1/metrics", nil)
+	httpRequest.Header.Set("Authorization", "Bearer test-service-key")
+	recorder = httptest.NewRecorder()
+	handler.ServeHTTP(recorder, httpRequest)
+	if recorder.Code != http.StatusOK {
+		t.Fatalf("authorized metrics status = %d", recorder.Code)
+	}
+	recorder = httptest.NewRecorder()
+	handler.ServeHTTP(recorder, httptest.NewRequest(http.MethodGet, "/ready", nil))
+	if recorder.Code != http.StatusOK || !bytes.Contains(recorder.Body.Bytes(), []byte(`"status":"ready"`)) {
+		t.Fatalf("GET ready status/body = %d %s", recorder.Code, recorder.Body)
+	}
 }
