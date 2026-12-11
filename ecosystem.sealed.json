@@ -1,0 +1,8 @@
+{
+  "algorithm": "aes-256-gcm",
+  "repository": "eco-legal-analytics-engine",
+  "iv": "nOAGIMZ5fJedbwl-",
+  "authTag": "mrZhJqW9wHnjRxjIx7iulQ",
+  "ciphertext": "tXHmMF-B2K0b8qTSMNOKQpSEZQZ9ikjkkmhaQZvJRBDS6PjGAAY43m5WzdW2NU0bk7da9uIbEpoRgEykxQhZ7N04BlJoeHi5_1DkmkiqYUKMfX18G9_K9z_H3riCQgt8kzz8DObNbwg6O7wu1QP0DmQYlTXCS2uwZMLskK1mKAkQCRUZj3j32amPdzBc9Ov_a9qg3P8MORo8U06CQWymEggYpcwy5EjkaJDA16ITJMNQWoap8gXS2Zv5ugUdOgsgl_fPyMZ3OyJ4F09sw6FmAs5kWlfA8To6uIecAernZnIA3yp-p7Z4jzkEXUTKe31jSGjwXH3p_JF0rlreSSRBiqEauh4rjpUVWSsxaIl8GhQhXpDcnbZ8r3FdXp9vMPOTNQNUHdjzxgksBrsD9GRKVZrMEVhayY7yJ85A2Rq0EvrkB-BWLEpYBI9Bp3qWvql9EvnsJJpfg-CAicPHo8W1fGBkDFKgjYMqoi3uBgys3f2IBKKY-jt6F78wHvqcJz1tqt65eCWk3eC_54m1hh2O4QSlRW0AT8CcDh5Qt-SIqLq-EZbhQNjKe3FTMDX4RntsYtd4UL3ucVqVvxMyCJrLYNP8s039-n322OvKN6oeSgUkIznjXduDf0szq7OMEJStCUG-N_IcDCPnKxW5lvtUvS3-m1KMfzWfj6-xRnHsRX9zvXgAzjJBlQVpSY5_XnoddaqcEeQy250XOnPgiplFSt-QbcygcoVC45j5vfBa8trE7Ljki-KQTXktWamyNuyj-mLdhg",
+  "encryptedAt": "2026-12-11T08:47:31.146Z"
+}
