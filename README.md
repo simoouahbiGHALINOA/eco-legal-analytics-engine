@@ -75,13 +75,13 @@ for related projects and shared tooling.
 </div>
 
 <!-- ECO-SYS PROFILE START -->
-## ⚖️ 📜 📊 📈 🧰 🫘 🐿 Legal Analytics Engine
+## ⚖️ Legal Analytics Engine
 
-**About:** Go legal analytics for matter workload, deadline exposure, case cycle time, and on-time SLA metrics.
+**About 📜:** Go legal analytics for matter workload, deadline exposure, case 📊 cycle time, and on-time SLA metrics. | ECO-SYS
 
-🔗 **Website:** [https://simoouahbighalinoa.github.io/eco-legal-analytics-engine/](https://simoouahbighalinoa.github.io/eco-legal-analytics-engine/)
+📈 **Website:** [https://simoouahbighalinoa.github.io/eco-legal-analytics-engine/](https://simoouahbighalinoa.github.io/eco-legal-analytics-engine/)
 
-💻 **Contribute:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests.
+**Contribute 🧰:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests. 🫘
 
-✨ **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
+🐿 **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
 <!-- ECO-SYS PROFILE END -->
